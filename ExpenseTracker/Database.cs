@@ -31,7 +31,6 @@ public class Database
     /// <summary>
     /// Reads all transactions from database
     /// </summary>
-    /// <returns></returns>
     public List<Transaction> GetAll()
     {
         using var connection = new SqliteConnection($"Data Source={dbPath}");
